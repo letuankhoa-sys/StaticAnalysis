@@ -1,0 +1,8 @@
+#ifndef PLATFORM_TYPES_H
+#define PLATFORM_TYPES_H
+
+#define CPU_TYPE_32
+#define CPU_BIT_ORDER_LSB2MSB
+#define CPU_BYTE_ORDER_LOW_BYTE_FIRST
+
+#endif
